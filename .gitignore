@@ -1,0 +1,21 @@
+# Data - NEVER commit patient data
+mimic-iv-3.1/
+*.csv.gz
+*.csv
+
+# Intermediate outputs (regenerable from scripts)
+output/intermediate/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
