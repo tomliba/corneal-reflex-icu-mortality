@@ -11,7 +11,7 @@ from matplotlib.ticker import MaxNLocator
 from pathlib import Path
 import json
 
-OUT = Path(r"C:\Claude projects\Alon\corneal_icu\output")
+OUT = Path(r"./output")
 FIGS = OUT / "figures"
 FIGS.mkdir(parents=True, exist_ok=True)
 
@@ -206,7 +206,7 @@ print("Generating eFigure 2: Assessment frequency...")
 cohort_cr = pd.read_parquet(OUT / "intermediate" / "cohort_features.parquet")
 import duckdb
 con = duckdb.connect()
-MIMIC = r"C:\Claude projects\Alon\mimic-iv-3.1"
+MIMIC = r"./mimic-iv-3.1"
 
 assess_freq = con.execute(f"""
 WITH cr AS (

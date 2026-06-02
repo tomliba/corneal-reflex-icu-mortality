@@ -13,7 +13,7 @@ from sklearn.metrics import roc_auc_score
 import json
 from pathlib import Path
 
-OUT = Path(r"C:\Claude projects\Alon\corneal_icu\output")
+OUT = Path(r"./output")
 TABLES = OUT / "tables"
 
 cohort = pd.read_parquet(OUT / "intermediate" / "cohort_features.parquet")
@@ -59,7 +59,7 @@ print("\n=== DISCRETE-TIME SURVIVAL ANALYSIS ===")
 
 import duckdb
 con = duckdb.connect()
-MIMIC = r"C:\Claude projects\Alon\mimic-iv-3.1"
+MIMIC = r"./mimic-iv-3.1"
 
 # Build person-day dataset from 48h onward
 cohort["intime"] = pd.to_datetime(cohort["intime"])

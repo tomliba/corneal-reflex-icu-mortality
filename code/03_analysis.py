@@ -13,7 +13,7 @@ from sklearn.metrics import roc_auc_score, brier_score_loss
 import json
 from pathlib import Path
 
-OUT = Path(r"C:\Claude projects\Alon\corneal_icu\output")
+OUT = Path(r"./output")
 TABLES = OUT / "tables"
 TABLES.mkdir(parents=True, exist_ok=True)
 

@@ -6,7 +6,7 @@ import pandas as pd
 import numpy as np
 from pathlib import Path
 
-OUT = Path(r"C:\Claude projects\Alon\corneal_icu\output\intermediate")
+OUT = Path(r"./output/intermediate")
 
 print("Loading cohort and event data...")
 cohort = pd.read_parquet(OUT / "cohort.parquet")

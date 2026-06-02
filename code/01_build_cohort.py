@@ -8,8 +8,8 @@ import pandas as pd
 import json
 from pathlib import Path
 
-MIMIC = r"C:\Claude projects\Alon\mimic-iv-3.1"
-OUT = Path(r"C:\Claude projects\Alon\corneal_icu\output\intermediate")
+MIMIC = r"./mimic-iv-3.1"
+OUT = Path(r"./output/intermediate")
 OUT.mkdir(parents=True, exist_ok=True)
 
 con = duckdb.connect()
